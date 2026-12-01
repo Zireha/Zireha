@@ -1,6 +1,6 @@
 ## Welcome and Hi! 👋
 
-🙍 I am Cheva. Currently growing as a Front End Developer.
+🙍 I am Zireha. Currently growing as a Front End Developer.
 
 🏢 Currently, I'm expertising as a Flutter Mobile Developer but also trying to learn as Fullstack Developer. Sometimes I also build a mobile app to challenge myself and as part of my growing process.
 
